@@ -84,7 +84,7 @@ function renderProducts() {
     return `
       <div class="col">
         <div class="card h-100 border-0 shadow-sm product-card">
-          <div class="product-img-wrap">
+          <div class="product-img-wrap overflow-hidden">
             <img src="${p.image}" alt="${p.name}" class="product-img" style="width:100%; hight:220px; object-fit: content;"loading="lazy">
           </div>
           <div class="card-body text-center">
