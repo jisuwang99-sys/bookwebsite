@@ -1,4 +1,4 @@
-
+console.log("testing")
 // ---------- 1. DATA ----------
 const IMG = "assets/images/";
 const products = [
