@@ -83,10 +83,10 @@ function renderProducts() {
     const left = p.stock - inCart;
     return `
       <div class="col">
-        <div class="card h-100 border-0 shadow-sm product-card">
-          <div class="product-img-wrap overflow-hidden">
-            <div style="width: 100%; height: 220px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
-              <img src="${p.image}" alt="${p.name}" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+        <div class="card h-100 border-0 shadow-sm product-card overflow-hidden">
+          <div class="product-img-wrap overflow-hidden ">
+            <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow-hidden" margin:"0">
+              <img src="${p.image}" alt="${p.name}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
           <div class="card-body text-center">
