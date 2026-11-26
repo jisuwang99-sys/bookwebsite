@@ -85,7 +85,7 @@ function renderProducts() {
       <div class="col">
         <div class="card h-100 border-0 shadow-sm product-card">
           <div class="product-img-wrap overflow-hidden">
-            <img src="${p.image}" alt="${p.name}" class="product-img" style="object-fit: content;"loading="lazy">
+            <img src="${p.image}" alt="${p.name}" class="product-img w-100" style="height: 220px; object-fit: contain;" loading="lazy">
           </div>
           <div class="card-body text-center">
             <span class="badge text-bg-secondary d-block mx-auto mb-2" style="width: fit-content">${p.category}</span>
@@ -190,7 +190,7 @@ function renderCart() {
       return `
         <li class="list-group-item px-0">
           <div class="d-flex align-items-center gap-3">
-            <img src="${p.image}" alt="${p.name}" class="cart-thumb" style="width:100%; hight:220px; object-fit: content;>
+            <img src="${p.image}" alt="${p.name}" class="cart-thumb rounded flex-shrink-0" style="width: 55px; height: 70px; object-fit: contain;">
             <div class="flex-grow-1">
               <div class="fw-semibold">${p.name}</div>
               <small class="text-muted">${money(p.price)} each</small>
